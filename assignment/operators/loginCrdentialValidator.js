@@ -60,4 +60,4 @@ function validateLoginCredentials(username, password, email, age) {
 }
 
 
-validateLoginCredentials("ab", "Test@123", "test@example.com", 25);
+validateLoginCredentials("ab", "Test@123", "test@example.com", 25); 
